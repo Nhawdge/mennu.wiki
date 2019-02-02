@@ -1,4 +1,4 @@
 # Week 1
-Day|Date|hours
----|---|---
-Friday|2/1| 2.5
+Date|In|Out|hours
+---|---|---|---
+2/1|9:30pm| 12:00am| 2.5
