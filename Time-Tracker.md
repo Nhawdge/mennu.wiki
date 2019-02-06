@@ -1,7 +1,1 @@
-## Week 1
-Date|In|Out|hours
----|---|---|---
-2/1|9:30 pm | 12:00 am| 2.5
-2/2|10:45 am| 12:00 pm| 1.25
-2/5|8:45 pm | -|-
-Total|||3.75
+https://docs.google.com/spreadsheets/d/1mQmpYXg34s22HIscMR7q7lCqeWggaX-mwZv0j_rdgeM/edit?usp=sharing
